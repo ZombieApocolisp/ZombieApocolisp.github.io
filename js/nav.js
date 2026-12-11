@@ -1,4 +1,5 @@
 const primaryNav = document.querySelector(".main-menu");
+const socialNav = document.querySelector(".social-media");
 const navToggle = document.querySelector(".mobile-nav-toggle");
 
 navToggle.addEventListener('click', () => {
@@ -6,9 +7,11 @@ navToggle.addEventListener('click', () => {
 
     if (visibility === "false") {
         primaryNav.setAttribute("data-visible", true);
+        socialNav.setAttribute("data-visible", true);
         navToggle.setAttribute("aria-expanded", true);
     } else if (visibility === "true") {
         primaryNav.setAttribute("data-visible", false);
+        socialNav.setAttribute("data-visible", false);
         navToggle.setAttribute("aria-expanded", false);
     }
 });
